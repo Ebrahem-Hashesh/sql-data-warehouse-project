@@ -49,3 +49,14 @@ sql-data-warehouse-project/
 └── tests/                      # Data quality and integrity validation scripts
     ├── quality_checks_silver.sql
     └── quality_checks_gold.sql
+
+🚀 How to Run
+1. Initialize Database & Schemas: Run scripts/init_database.sql in SQL Server.
+
+2. Create & Load Bronze Layer: Execute the DDL script in scripts/bronze/ and run the Bronze load stored procedure (update the CSV file paths to match your local datasets/ directory).
+
+3. Create & Load Silver Layer: Execute the DDL script in scripts/silver/ and run the Silver load stored procedure.
+
+4. Create Gold Views: Run scripts/gold/ddl_gold.sql to build the analytical Star Schema views.
+
+5. Run Quality Checks: Execute the validation queries in tests/ to verify data integrity across Silver and Gold layers.
